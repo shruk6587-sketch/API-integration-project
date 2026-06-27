@@ -15,7 +15,7 @@ https://shruk6587-sketch.github.io/API-integration-project/
 
 💻 GitHub Repository:
 
-
+https://github.com/shruk6587-sketch/API-integration-project.git
 ---
 
 ## ✨ Features
